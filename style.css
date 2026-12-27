@@ -595,14 +595,25 @@ em{ font-style: italic; color: #E7C989; text-shadow: 0 2px 18px rgba(23,39,32,0.
 }
 
 .consult-cta{ text-align:center; padding: 0 32px 140px; }
-.consult-cta-btn{
-  display:inline-block; padding: 20px 48px;
+.consult-cta-btn, .consult-cta button{
+  display:inline-block; padding: 20px 48px; border: 0; border-radius: 0; cursor: pointer;
+  font-family: var(--body); font-weight: 400; line-height: inherit;
   background: var(--moss-deep); color: var(--cream-ink);
   font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase;
   transition: background 0.25s ease, transform 0.25s ease;
 }
-.consult-cta-btn:hover{ background: var(--moss); transform: translateY(-2px); }
+/* !important: Google pune culoarea inline */
+.consult-cta-btn:hover, .consult-cta button:hover{ background: var(--moss) !important; transform: translateY(-2px); }
 .consult-cta-note{ margin: 18px 0 0; font-size: 12.5px; color: #8a8776; }
+
+/* fereastra Google Calendar e transparentă implicit */
+body > div > iframe[src*="calendar.google.com"]{ background: #fff !important; }
+
+/* fereastra Google Calendar pe telefon: margini mai mici, calendar mai lat */
+@media (max-width: 700px){
+  body > div:has(> iframe[src*="calendar.google.com"]){ padding: 64px 10px 10px !important; }
+  body > div:has(> iframe[src*="calendar.google.com"]) > button{ top: 14px !important; right: 10px !important; }
+}
 
 /* ================================================================
    PROJECT CLOSING CTA (shared — used on verdant-kitchen.html)

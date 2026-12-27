@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://calendar.google.com/calendar/scheduling-button-script.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -115,9 +116,23 @@
 </div>
 
 <div class="consult-cta">
-  <!-- TODO Rahela: înlocuiește href="#" cu link-ul tău de Google Calendar Appointment Schedule -->
-  <a class="consult-cta-btn" href="#">Alege o dată</a>
-  <p class="consult-cta-note">Vei fi redirecționat către calendarul de programări.</p>
+  <!-- Google Calendar Appointment Scheduling: butonul este inserat aici de scriptul Google -->
+  <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+  <script>
+  (function() {
+    var target = document.currentScript;
+    window.addEventListener('load', function() {
+      calendar.schedulingButton.load({
+        url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3pGBFHqt5dFtOELwTbi9o4uq5OQINUA2YQwxOVkw_4vpL3qlmleCqXGJkjQSOnBavK1Gk3Q9jL?gv=true',
+        color: '#172720',
+        label: 'Alege o dată',
+        target,
+      });
+    });
+  })();
+  </script>
+  <noscript><a class="consult-cta-btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3pGBFHqt5dFtOELwTbi9o4uq5OQINUA2YQwxOVkw_4vpL3qlmleCqXGJkjQSOnBavK1Gk3Q9jL?gv=true">Alege o dată</a></noscript>
+  <p class="consult-cta-note">Calendarul de programări se deschide direct în pagină.</p>
 </div>
 
 <footer class="footer" id="contact">
@@ -128,10 +143,10 @@
     <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener" aria-label="Instagram">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
     </a>
-    <a href="#" target="_blank" rel="noopener" aria-label="TikTok">
+    <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener" aria-label="TikTok">
       <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M16.5 3c.3 2 1.7 3.6 4 3.9v3c-1.4 0-2.8-.4-4-1.2v6.2c0 3.4-2.7 6.1-6.1 6.1S4.3 18.3 4.3 14.9c0-3.3 2.6-6 5.9-6.1v3.1c-1.6.1-2.9 1.4-2.9 3 0 1.7 1.3 3 3 3s3-1.3 3-3V3h3.2z"/></svg>
     </a>
-    <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener" aria-label="LinkedIn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="11" x2="8" y2="16"/><line x1="8" y1="8" x2="8" y2="8"/><line x1="12" y1="11" x2="12" y2="16"/><path d="M12 13c0-1.5 1-2 2-2s2 .5 2 2v3"/></svg>
     </a>
   </div>
