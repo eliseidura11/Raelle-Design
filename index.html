@@ -7,11 +7,12 @@
 <meta name="description" content="Interioare rezidențiale construite în jurul unui singur material. Proiecte, pachete și consultanță privată cu Rahela Ciurchea, arhitect.">
 <meta property="og:title" content="Raëlle Design, studio de design interior în București">
 <meta property="og:description" content="Interioare rezidențiale construite în jurul unui singur material. Proiecte, pachete și consultanță privată cu Rahela Ciurchea, arhitect.">
+<meta name="theme-color" content="#120E0B">
 <link rel="icon" href="img/studio/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/forum-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.add('motion')</script>
 </head>
 <body data-tone="night">
 
@@ -20,9 +21,9 @@
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
   <nav class="bar-links" id="menu" aria-label="Navigare principală">
     <div>
-      <a href="index.html#proiecte">Proiecte</a>
-      <a href="index.html#studio">Studio</a>
-      <a href="index.html#pachete">Pachete</a>
+      <a href="#proiecte">Proiecte</a>
+      <a href="#studio">Studio</a>
+      <a href="#pachete">Pachete</a>
     </div>
     <div>
       <a href="consultanta.html">Consultanță</a>
@@ -33,220 +34,193 @@
 
 <main>
 <section class="cover" data-tone="night">
-  <div class="cover-pic"><img src="img/bordeaux/tub-evening-800.webp" srcset="img/bordeaux/tub-evening-800.webp 800w, img/bordeaux/tub-evening-1600.webp 1600w" sizes="(max-width:900px) 92vw, 48vw" width="1600" height="2000" alt="Cadă albă seara, sub trei corpuri de iluminat din bronz, în Bordeaux Apartment" fetchpriority="high"></div>
-  <span class="wordmark" role="img" aria-label="Raëlle"></span>
-  <h1>Interioare construite în jurul unui singur material</h1>
-  <p>Studio de design interior, București</p>
-</section>
-
-<section class="grid thought air" data-tone="day">
-  <p class="say">Alegem întâi materialul: o piatră, o esență de lemn, un ton de tencuială. Apoi lăsăm restul camerei să îi răspundă.</p>
-  <p>Lucrăm la proiecte rezidențiale complete, de la compartimentare până la ultimul tocător de pe blat.</p>
-</section>
-
-<div data-tone="day" id="proiecte"></div>
-<section class="grid spread v air" data-tone="verdant">
-  <a class="pic big" href="work/verdant-kitchen.html" tabindex="-1" aria-hidden="true"><img src="img/verdant/island-800.webp" srcset="img/verdant/island-800.webp 800w, img/verdant/island-1600.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="2000" alt="Insulă din marmură verde cu colțuri rotunjite, sub un candelabru din tuburi de sticlă" loading="lazy" style="view-transition-name:room-verdant"></a>
-  <a class="name" href="work/verdant-kitchen.html">
-    <h2>Verdant<br>Kitchen</h2>
-    <p>Marmură verde<br>București, 2026</p>
-    <span class="go">Vezi proiectul</span>
-  </a>
-  <div class="pic small"><img src="img/verdant/counter-800.webp" srcset="img/verdant/counter-800.webp 800w, img/verdant/counter-1600.webp 1200w" sizes="(max-width:900px) 92vw, 24vw" width="1200" height="1500" alt="Mere verzi pe o insulă din marmură verde, lângă un perete din aceeași piatră" loading="lazy"></div>
-</section>
-
-<section class="grid spread b air" data-tone="bordeaux">
-  <a class="pic big" href="work/bordeaux-apartment/index.html" tabindex="-1" aria-hidden="true"><img src="img/bordeaux/bath-800.webp" srcset="img/bordeaux/bath-800.webp 800w, img/bordeaux/bath-1600.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="2000" alt="Cadă freestanding sub trei corpuri de iluminat din bronz, cu tapet toile de Jouy" loading="lazy" style="view-transition-name:room-bordeaux"></a>
-  <a class="name" href="work/bordeaux-apartment/index.html">
-    <h2>Bordeaux<br>Apartment</h2>
-    <p>Marmură cu vine roșii<br>București, 2026</p>
-    <span class="go">Vezi proiectul</span>
-  </a>
-  <div class="pic small"><img src="img/bordeaux/sinks-detail-800.webp" srcset="img/bordeaux/sinks-detail-800.webp 800w, img/bordeaux/sinks-detail-1600.webp 1600w" sizes="(max-width:900px) 92vw, 24vw" width="1600" height="2000" alt="Lavoar rotund pe piedestal din marmură cu vine roșii" loading="lazy"></div>
-</section>
-
-<section class="grid spread o air" data-tone="oak">
-  <a class="pic big" href="work/oak-house/index.html" tabindex="-1" aria-hidden="true"><img src="img/oak/living-room-800.webp" srcset="img/oak/living-room-800.webp 800w, img/oak/living-room-1600.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="2000" alt="Canapea verde-salvie, tavan cu grinzi din lemn și scară în spatele unui paravan din corzi" loading="lazy" style="view-transition-name:room-oak"></a>
-  <a class="name" href="work/oak-house/index.html">
-    <h2>Oak<br>House</h2>
-    <p>Stejar deschis<br>București, 2026</p>
-    <span class="go">Vezi proiectul</span>
-  </a>
-  <div class="pic small"><img src="img/oak/wc-vanity-800.webp" srcset="img/oak/wc-vanity-800.webp 800w, img/oak/wc-vanity-1600.webp 1600w" sizes="(max-width:900px) 92vw, 24vw" width="1600" height="2000" alt="Baie de serviciu verde închis, cu oglindă ovală" loading="lazy"></div>
-</section>
-
-<section class="grid others air" data-tone="day">
-  <h2>Alte proiecte</h2>
-  <ul>
-    <li>
-      <h3>Reborn House</h3>
-      <p>Transformarea unei vechi case cu accente interbelice. Tâmplăria originală a fost păstrată, iar interiorul a fost regândit cu mici accente tematice stilului arhitectural original.</p>
-      <div>În curs de implementare<br>București, 2026</div>
-    </li>
-    <li>
-      <h3>LA Apartment</h3>
-      <p>Un interior în stil Japandi reinterpretat după nevoile clienților: multe spații de depozitare, într-o atmosferă caldă și aerisită. Mobilier la comandă, cu fișe tehnice gata de implementare.</p>
-      <div>Concept, realizat în colaborare<br>București, 2026</div>
-    </li>
-    <li>
-      <h3>EM House</h3>
-      <p>Pornit de la nevoia unui makeover, proiectul a ajuns la o transformare mult mai elaborată, maximizând tot potențialul casei.</p>
-      <div>În curs de implementare<br>Dâmbovița, 2026</div>
-    </li>
-    <li>
-      <h3>AG Apartment</h3>
-      <p>Potențialul de transformare al unui apartament din perioada comunistă într-un interior la standarde actuale, fără intervenții structurale.</p>
-      <div>Implementat<br>București, 2025</div>
-    </li>
-    <li>
-      <h3>Farmhouse Kitchen</h3>
-      <p>O bucătărie curajoasă în stil farmhouse, care exprimă personalitatea clienților până în cel mai mic detaliu.</p>
-      <div>În curs de implementare<br>București, 2026</div>
-    </li>
-    <li>
-      <h3>Amenajare living</h3>
-      <p>Makeover în stil Japandi, cu influențe moderniste.</p>
-      <div>În curs de implementare<br>București, 2026</div>
-    </li>
-    <li>
-      <h3>B Project</h3>
-      <p>Un interior atemporal ce îmbină stilul neoclasic cu influențe luxury moderniste, unde culoarea de accent este pusă în prim-plan.</p>
-      <div>Concept<br>București, 2026</div>
-    </li>
-  </ul>
-</section>
-
-<section class="grid studio air" data-tone="day" id="studio">
-  <div class="pic"><img src="img/studio/portrait-800.webp" srcset="img/studio/portrait-800.webp 800w, img/studio/portrait-1000.webp 1000w" sizes="(max-width:900px) 92vw, 34vw" width="1000" height="1488" alt="Portret alb-negru al Rahelei Ciurchea, într-o grădină" loading="lazy"></div>
-  <div>
-    <h2>Rahela Ciurchea</h2>
-    <p>Sunt arhitect, cu studii la Universitatea de Arhitectură și Urbanism „Ion Mincu” și cu o mare pasiune pentru designul interior.</p>
-    <p>Formarea în arhitectură mă ajută să tratez fiecare proiect ca pe un proces complet și coerent: de la conceptul inițial și planificarea spațiului, la detalii tehnice, mobilier la comandă și implementare.</p>
-    <p>În centrul muncii mele stă relația apropiată cu fiecare client. Îi înțeleg stilul de viață, rutina și aspirațiile, apoi le traduc în spații personale, funcționale și autentice.</p>
-    <p>Cu atenție la proporții, la materiale și la fiecare detaliu, urmăresc interioare atemporale, cu echilibru, caracter și un sentiment puternic de apartenență.</p>
+  <div class="pin">
+    <div class="door">
+      <div class="hole">
+        <img class="room" src="img/cover/room-1834.webp" srcset="img/cover/room-1000.webp 1000w, img/cover/room-1834.webp 1834w" sizes="(max-aspect-ratio:13/10) 200vw, 100vw" width="1834" height="2514" fetchpriority="high" alt="Bucătărie cu perete și insulă din marmură verde, văzută printr-o ușă largă din stejar">
+        <span class="veil"></span>
+      </div>
+      <img class="frame" src="img/cover/frame-2400.webp" srcset="img/cover/frame-1200.webp 1200w, img/cover/frame-2400.webp 2400w" sizes="(max-aspect-ratio:13/10) 118vw, 200vw" width="2400" height="2644" alt="">
+    </div>
+    <span class="wordmark is-large" role="img" aria-label="Raëlle"></span>
+    <h1 class="l">Interioare construite în jurul unui singur material</h1>
+    <p class="r">Studio de design interior, București</p>
+    <a class="here" href="work/verdant-kitchen.html"><span>Verdant Kitchen, București</span><span class="go">Vezi proiectul</span></a>
   </div>
 </section>
 
-<section class="grid does air" data-tone="day" id="servicii">
-  <h2 class="say">Design interior complet, planificarea spațiului, mobilier la comandă, styling și selecție de obiecte.</h2>
-  <ul>
-    <li><strong>Design interior complet</strong>De la concept la final: compartimentare, materiale, iluminat, mobilier și styling.</li>
-    <li><strong>Planificarea spațiului</strong>Regândim planul în funcție de cum te miști și cum folosești fiecare cameră.</li>
-    <li><strong>Mobilier la comandă</strong>Corpuri și tâmplărie desenate și detaliate special pentru spațiul tău.</li>
-    <li><strong>Styling și selecție de obiecte</strong>Ceramică, textile și obiecte alese să continue povestea materialului din cameră.</li>
-  </ul>
+<section class="say" data-tone="day">
+  <p>Alegem întâi materialul: o piatră, o esență de lemn, un ton de tencuială. Apoi lăsăm restul camerei să îi răspundă.</p>
 </section>
 
-<section class="grid hour air" data-tone="bordeaux">
-  <div class="pic"><img src="img/bordeaux/tub-day-800.webp" srcset="img/bordeaux/tub-day-800.webp 800w, img/bordeaux/tub-day-1600.webp 1600w" sizes="(max-width:900px) 92vw, 42vw" width="1600" height="2000" alt="Cadă albă lângă fereastră, pe o platformă din marmură cu vine roșii" loading="lazy"></div>
-  <div>
-    <h2>O oră împreună, un plan clar</h2>
-    <p>O oră dedicată exclusiv proiectului tău, direct cu mine, online. Primești recomandările și în scris, la final.</p>
-    <p>100 €</p>
-    <a class="go" href="consultanta.html">Consultanță privată</a>
+<section class="scene" data-tone="night" id="proiecte" aria-label="Proiecte">
+  <div class="pin">
+  <a class="stage" href="work/verdant-kitchen.html">
+    <h2 class="words"><span class="a">Verdant</span> <span class="b">Kitchen</span></h2>
+    <div class="pic"><img src="img/verdant/island-800.webp" srcset="img/verdant/island-800.webp 800w, img/verdant/island-1600.webp 1600w" sizes="(max-width:900px) 74vw, 40vw" width="1600" height="2000" alt="" loading="lazy"></div>
+    <p class="l">Marmură verde, stejar, ipsos</p>
+    <p class="r">București, 2026</p>
+    <span class="go mid">Vezi proiectul</span>
+  </a>
+  <a class="stage" href="work/bordeaux-apartment/index.html">
+    <h2 class="words"><span class="a">Bordeaux</span> <span class="b">Apartment</span></h2>
+    <div class="pic"><img src="img/bordeaux/bath-800.webp" srcset="img/bordeaux/bath-800.webp 800w, img/bordeaux/bath-1600.webp 1600w" sizes="(max-width:900px) 74vw, 40vw" width="1600" height="2000" alt="" loading="lazy"></div>
+    <p class="l">Marmură cu vine roșii, stejar, catifea</p>
+    <p class="r">București, 2026</p>
+    <span class="go mid">Vezi proiectul</span>
+  </a>
+  <a class="stage" href="work/oak-house/index.html">
+    <h2 class="words"><span class="a">Oak</span> <span class="b">House</span></h2>
+    <div class="pic"><img src="img/oak/living-room-800.webp" srcset="img/oak/living-room-800.webp 800w, img/oak/living-room-1600.webp 1600w" sizes="(max-width:900px) 74vw, 40vw" width="1600" height="2000" alt="" loading="lazy"></div>
+    <p class="l">Stejar deschis, nuc, in</p>
+    <p class="r">București, 2026</p>
+    <span class="go mid">Vezi proiectul</span>
+  </a>
   </div>
 </section>
 
-<section class="menu air" data-tone="oak" id="pachete">
-  <h2>Pachete</h2>
-  <p>Trei niveluri de implicare, de la îndrumare punctuală până la management complet de șantier.</p>
-  <article>
-    <header><h3>Esențial</h3><span>Preț personalizat</span></header>
-    <p>Pentru cei care au nevoie de puțină îndrumare și de modificări în locuința lor. Prețul se calculează în funcție de metraj și de complexitate.</p>
-    <details>
-      <summary><span class="go">Ce include</span></summary>
-      <ul>
-        <li>Definirea brief-ului (scop și nevoi)</li>
-        <li>1 variantă de planimetrie 2D basic</li>
-        <li>Plan amenajare și cotare mobilier</li>
-        <li>Schițe de concept și moodboarduri</li>
-        <li>Modelare 3D și propunere vizuală</li>
-        <li>Analizare plan electric</li>
-        <li>2 ședințe de asistență online (30 min)</li>
-      </ul>
-      <p>Nu include planuri 2D sanitare și electrice detaliate, planuri 2D/3D pentru mobilier custom și execuție, vizite de șantier și showroom.</p>
-    </details>
-    <a class="go" href="oferta.html?pachet=esential">Cere o ofertă<span class="sr"> pentru pachetul Esențial</span></a>
-  </article>
-  <article>
-    <header><h3>Premium</h3><span>40 € / mp</span></header>
-    <p>Servicii complete de proiectare și îndrumare, pentru un proiect întreg de design interior.</p>
-    <details>
-      <summary><span class="go">Ce include</span></summary>
-      <ul>
-        <li>Definirea brief-ului</li>
-        <li>3 variante de planimetrie 2D</li>
-        <li>Schițe de concept și moodboarduri</li>
-        <li>Modelare 3D și propunere vizuală</li>
-        <li>Plan 2D sanitare, electrice, tavane</li>
-        <li>Stereotomii (gresie, faianță, parchet)</li>
-        <li>Planuri 2D/3D mobilier custom, execuție</li>
-        <li>Detalii tehnice de execuție și BOQ</li>
-        <li>2 vizite de șantier (1h/vizită)</li>
-        <li>3 vizite în showroom pentru materiale</li>
-      </ul>
-    </details>
-    <a class="go" href="oferta.html?pachet=premium">Cere o ofertă<span class="sr"> pentru pachetul Premium</span></a>
-  </article>
-  <article>
-    <header><h3>Luxury</h3><span>57 € / mp</span></header>
-    <p>Management și implementare completă, pentru cei care vor să scape de grija șantierului.</p>
-    <details>
-      <summary><span class="go">Ce include</span></summary>
-      <ul>
-        <li>Întregul pachet Premium</li>
-        <li>Coordonarea echipelor implicate</li>
-        <li>Gestionarea comenzilor de materiale</li>
-        <li>Monitorizarea execuției pe șantier</li>
-        <li>Comunicarea cu furnizorii</li>
-        <li>Managementul șantierului, raportare</li>
-        <li>6 vizite de șantier (1,5h/vizită)</li>
-      </ul>
-    </details>
-    <a class="go" href="oferta.html?pachet=luxury">Cere o ofertă<span class="sr"> pentru pachetul Luxury</span></a>
-  </article>
-  <p class="foot-note">Prețurile includ TVA.</p>
+<section class="ledger" data-tone="day">
+  <header><h2>Alte proiecte</h2></header>
+  <ul class="rows">
+    <li class="row"><div><h3>Reborn House</h3><p class="meta">București, 2026<br>În curs de implementare</p></div><p>Transformarea unei vechi case cu accente interbelice. Tâmplăria originală a fost păstrată, iar interiorul a fost regândit cu mici accente tematice stilului arhitectural original.</p></li>
+    <li class="row"><div><h3>LA Apartment</h3><p class="meta">București, 2026<br>Concept, realizat în colaborare</p></div><p>Un interior în stil Japandi reinterpretat după nevoile clienților: multe spații de depozitare, într-o atmosferă caldă și aerisită. Mobilier la comandă, cu fișe tehnice gata de implementare.</p></li>
+    <li class="row"><div><h3>EM House</h3><p class="meta">Dâmbovița, 2026<br>În curs de implementare</p></div><p>Pornit de la nevoia unui makeover, proiectul a ajuns la o transformare mult mai elaborată, maximizând tot potențialul casei.</p></li>
+    <li class="row"><div><h3>AG Apartment</h3><p class="meta">București, 2025<br>Implementat</p></div><p>Potențialul de transformare al unui apartament din perioada comunistă într-un interior la standarde actuale, fără intervenții structurale.</p></li>
+    <li class="row"><div><h3>Farmhouse Kitchen</h3><p class="meta">București, 2026<br>În curs de implementare</p></div><p>O bucătărie curajoasă în stil farmhouse, care exprimă personalitatea clienților până în cel mai mic detaliu.</p></li>
+    <li class="row"><div><h3>Amenajare living</h3><p class="meta">București, 2026<br>În curs de implementare</p></div><p>Makeover în stil Japandi, cu influențe moderniste.</p></li>
+    <li class="row"><div><h3>B Project</h3><p class="meta">București, 2026<br>Concept</p></div><p>Un interior atemporal ce îmbină stilul neoclasic cu influențe luxury moderniste, unde culoarea de accent este pusă în prim-plan.</p></li>
+  </ul>
 </section>
 
-<section class="grid faq air" data-tone="oak" id="intrebari">
-  <h2>Întrebări frecvente</h2>
-  <div>
-    <details name="faq">
-      <summary>Cât durează un proiect de design interior?</summary>
-      <p>În medie, între 8 și 14 săptămâni, în funcție de complexitatea și mărimea proiectului, de la prima consultanță până la predarea documentației tehnice.</p>
-    </details>
-    <details name="faq">
-      <summary>Cum procedăm dacă nu îmi place propunerea?</summary>
-      <p>Se întâmplă rar, pentru că stabilim direcția clar de la început și nu trecem la etapa 3D până nu ajungem la o propunere vizuală care reflectă întocmai dorințele și cerințele tale. Dacă totuși se întâmplă, putem adapta și modifica proiectul în limita contractuală.</p>
-    </details>
-    <details name="faq">
-      <summary>Există un buget minim?</summary>
-      <p>Da. Bugetul minim este de 2.000 € pentru partea de concept și de 25.000 € pentru implementare, unde contează cât mobilier la comandă și ce finisaje alegi, dar și echipa de muncitori cu care lucrezi. De cele mai multe ori, reducerile de care beneficiezi datorită colaborărilor mele cu diferiți furnizori ajung să acopere o parte din onorariul minim de concept.</p>
-    </details>
-    <details name="faq">
-      <summary>Te ocupi și de partea de implementare?</summary>
-      <p>Mă ocup de managementul proiectului: supervizez, coordonez echipele și gestionez comenzile, astfel încât la final să te poți muta într-un apartament exact ca cel din concept. Îți recomand echipe de muncitori cu care colaborez, însă nu ești obligat să lucrezi cu ele. Pe viitor voi oferi și proiecte la cheie, în care mă ocup cu echipa mea de la început până la final.</p>
-    </details>
-    <details name="faq">
-      <summary>Preiei proiecte în toată țara?</summary>
-      <p>Da. Avem deja proiecte în București, Dâmbovița și județul Hunedoara. Ofer consultanță video online și mă deplasez la destinația proiectului în punctele-cheie, atunci când este necesar.</p>
-    </details>
+<section class="stage" data-tone="night" id="studio">
+    <h2 class="words"><span class="a">Rahela</span> <span class="b">Ciurchea</span></h2>
+    <div class="pic bw"><img src="img/studio/portrait-800.webp" srcset="img/studio/portrait-800.webp 800w, img/studio/portrait-1000.webp 1000w" sizes="(max-width:900px) 74vw, 40vw" width="1000" height="1488" alt="Portret alb-negru al Rahelei Ciurchea, într-o grădină" loading="lazy"></div>
+    <p class="l">Arhitect, fondatoarea studioului</p>
+    <p class="r">Universitatea de Arhitectură<br>și Urbanism „Ion Mincu”</p>
+  </section>
+
+<section class="say" data-tone="day">
+  <p>Tratez fiecare proiect ca pe un proces complet: de la conceptul inițial și planificarea spațiului, la detalii tehnice, mobilier la comandă și implementare.</p>
+</section>
+
+<section class="ledger" data-tone="day" id="servicii">
+  <header><h2>Servicii</h2><p>Îți înțeleg stilul de viață, rutina și aspirațiile, apoi le traduc în spații personale, funcționale și autentice.</p></header>
+  <ul class="rows">
+    <li class="row"><div><h3>Design interior complet</h3></div><p>De la concept la final: compartimentare, materiale, iluminat, mobilier și styling.</p></li>
+    <li class="row"><div><h3>Planificarea spațiului</h3></div><p>Regândim planul în funcție de cum te miști și cum folosești fiecare cameră.</p></li>
+    <li class="row"><div><h3>Mobilier la comandă</h3></div><p>Corpuri și tâmplărie desenate și detaliate special pentru spațiul tău.</p></li>
+    <li class="row"><div><h3>Styling și obiecte</h3></div><p>Ceramică, textile și obiecte alese să continue povestea materialului din cameră.</p></li>
+  </ul>
+</section>
+
+<a class="stage" href="consultanta.html" data-tone="night">
+    <h2 class="words"><span class="a">O oră</span> <span class="b">împreună</span></h2>
+    <div class="pic"><img src="img/oak/dining-detail-800.webp" srcset="img/oak/dining-detail-800.webp 800w, img/oak/dining-detail-1600.webp 1600w" sizes="(max-width:900px) 74vw, 40vw" width="1600" height="2000" alt="" loading="lazy"></div>
+    <p class="l">Consultanță privată, online</p>
+    <p class="r">100 €</p>
+    <span class="go mid">Vezi cum decurge</span>
+  </a>
+
+<section class="ledger" data-tone="day" id="pachete">
+  <header><h2>Pachete</h2><p>Trei niveluri de implicare, de la îndrumare punctuală până la management complet de șantier. Prețurile includ TVA.</p></header>
+  <div class="rows">
+    <article class="row">
+      <div><h3>Esențial</h3><p class="price">Preț personalizat</p></div>
+      <div>
+        <p>Pentru cei care au nevoie de puțină îndrumare și de modificări în locuința lor. Prețul se calculează în funcție de metraj și de complexitate.</p>
+        <div class="duo">
+        <details class="inc">
+          <summary><span class="go">Ce include</span></summary>
+          <ul>
+            <li>Definirea brief-ului (scop și nevoi)</li>
+            <li>1 variantă de planimetrie 2D basic</li>
+            <li>Plan amenajare și cotare mobilier</li>
+            <li>Schițe de concept și moodboarduri</li>
+            <li>Modelare 3D și propunere vizuală</li>
+            <li>Analizare plan electric</li>
+            <li>2 ședințe de asistență online (30 min)</li>
+          </ul>
+          <p>Nu include planuri 2D sanitare și electrice detaliate, planuri 2D/3D pentru mobilier custom și execuție, vizite de șantier și showroom.</p>
+        </details>
+        <div class="acts"><a class="go" href="oferta.html?pachet=esential#formular">Cere o ofertă<span class="sr"> pentru pachetul Esențial</span></a></div>
+        </div>
+      </div>
+    </article>
+    <article class="row">
+      <div><h3>Premium</h3><p class="price">40 € / mp</p></div>
+      <div>
+        <p>Servicii complete de proiectare și îndrumare, pentru un proiect întreg de design interior.</p>
+        <div class="duo">
+        <details class="inc">
+          <summary><span class="go">Ce include</span></summary>
+          <ul>
+            <li>Definirea brief-ului</li>
+            <li>3 variante de planimetrie 2D</li>
+            <li>Schițe de concept și moodboarduri</li>
+            <li>Modelare 3D și propunere vizuală</li>
+            <li>Plan 2D sanitare, electrice, tavane</li>
+            <li>Stereotomii (gresie, faianță, parchet)</li>
+            <li>Planuri 2D/3D mobilier custom, execuție</li>
+            <li>Detalii tehnice de execuție și BOQ</li>
+            <li>2 vizite de șantier (1h/vizită)</li>
+            <li>3 vizite în showroom pentru materiale</li>
+          </ul>
+        </details>
+        <div class="acts"><a class="go" href="oferta.html?pachet=premium#formular">Cere o ofertă<span class="sr"> pentru pachetul Premium</span></a></div>
+        </div>
+      </div>
+    </article>
+    <article class="row">
+      <div><h3>Luxury</h3><p class="price">57 € / mp</p></div>
+      <div>
+        <p>Management și implementare completă, pentru cei care vor să scape de grija șantierului.</p>
+        <div class="duo">
+        <details class="inc">
+          <summary><span class="go">Ce include</span></summary>
+          <ul>
+            <li>Întregul pachet Premium</li>
+            <li>Coordonarea echipelor implicate</li>
+            <li>Gestionarea comenzilor de materiale</li>
+            <li>Monitorizarea execuției pe șantier</li>
+            <li>Comunicarea cu furnizorii</li>
+            <li>Managementul șantierului, raportare</li>
+            <li>6 vizite de șantier (1,5h/vizită)</li>
+          </ul>
+        </details>
+        <div class="acts"><a class="go" href="oferta.html?pachet=luxury#formular">Cere o ofertă<span class="sr"> pentru pachetul Luxury</span></a></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="ledger" data-tone="day" id="intrebari">
+  <header><h2>Întrebări</h2></header>
+  <div class="rows">
+    <details class="ask" name="faq"><summary>Cât durează un proiect de design interior?</summary><p>În medie, între 8 și 14 săptămâni, în funcție de complexitatea și mărimea proiectului, de la prima consultanță până la predarea documentației tehnice.</p></details>
+    <details class="ask" name="faq"><summary>Cum procedăm dacă nu îmi place propunerea?</summary><p>Se întâmplă rar, pentru că stabilim direcția clar de la început și nu trecem la etapa 3D până nu ajungem la o propunere vizuală care reflectă întocmai dorințele și cerințele tale. Dacă totuși se întâmplă, putem adapta și modifica proiectul în limita contractuală.</p></details>
+    <details class="ask" name="faq"><summary>Există un buget minim?</summary><p>Da. Bugetul minim este de 2.000 € pentru partea de concept și de 25.000 € pentru implementare, unde contează cât mobilier la comandă și ce finisaje alegi, dar și echipa de muncitori cu care lucrezi. De cele mai multe ori, reducerile de care beneficiezi datorită colaborărilor mele cu diferiți furnizori ajung să acopere o parte din onorariul minim de concept.</p></details>
+    <details class="ask" name="faq"><summary>Te ocupi și de partea de implementare?</summary><p>Mă ocup de managementul proiectului: supervizez, coordonez echipele și gestionez comenzile, astfel încât la final să te poți muta într-un apartament exact ca cel din concept. Îți recomand echipe de muncitori cu care colaborez, însă nu ești obligat să lucrezi cu ele. Pe viitor voi oferi și proiecte la cheie, în care mă ocup cu echipa mea de la început până la final.</p></details>
+    <details class="ask" name="faq"><summary>Preiei proiecte în toată țara?</summary><p>Da. Avem deja proiecte în București, Dâmbovița și județul Hunedoara. Ofer consultanță video online și mă deplasez la destinația proiectului în punctele-cheie, atunci când este necesar.</p></details>
   </div>
 </section>
 </main>
 
 <footer class="foot" data-tone="night" id="contact">
-  <span class="wordmark" aria-hidden="true"></span>
-  <a class="foot-mail" href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a>
-  <div class="foot-links">
+  <div class="hello">
+    <p>Hai să vorbim despre spațiul tău</p>
+    <a class="go" href="oferta.html">Cere o ofertă</a>
+  </div>
+  <span class="wordmark is-large" aria-hidden="true"></span>
+  <p class="l"><a href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a></p>
+  <p class="r">
     <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener">TikTok</a>
     <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
-  <p class="foot-end">Raëlle Design, București</p>
+  </p>
 </footer>
 
 <script src="vendor/lenis.min.js"></script>
-<script src="script.js"></script>
+<script src="script.js" onerror="document.documentElement.classList.remove('motion')"></script>
 </body>
 </html>
