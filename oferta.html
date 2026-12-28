@@ -3,45 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cere o ofertă, Raëlle Design</title>
+<title>Contact, Raëlle Design</title>
 <meta name="description" content="Povestește despre spațiul tău și primești o ofertă personalizată de la Raëlle Design.">
-<meta property="og:title" content="Cere o ofertă, Raëlle Design">
+<meta property="og:title" content="Contact, Raëlle Design">
 <meta property="og:description" content="Povestește despre spațiul tău și primești o ofertă personalizată de la Raëlle Design.">
 <link rel="icon" href="img/studio/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/forum-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="on-celadon">
+<body data-tone="day">
 
-<header class="bar on-celadon">
+<header class="bar">
   <a class="bar-logo" href="index.html"><span class="wordmark"></span><span class="sr">Raëlle Design, pagina principală</span></a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
-  <nav id="menu" aria-label="Navigare principală">
-    <a href="index.html#proiecte">Proiecte</a>
-    <a href="index.html#servicii">Servicii</a>
-    <a href="index.html#despre">Despre</a>
-    <a href="index.html#preturi">Prețuri</a>
-    <a href="consultanta.html">Consultanță</a>
-    <a class="btn" href="oferta.html">Cere o ofertă</a>
+  <nav class="bar-links" id="menu" aria-label="Navigare principală">
+    <div>
+      <a href="index.html#proiecte">Proiecte</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#pachete">Pachete</a>
+    </div>
+    <div>
+      <a href="consultanta.html">Consultanță</a>
+      <a href="oferta.html">Contact</a>
+    </div>
   </nav>
 </header>
 
 <main>
-<div class="quote">
-  <section class="quote-side on-celadon">
-    <div>
-      <h1>Cere o ofertă</h1>
-      <p class="lead">Ai un proiect în minte? Povestește-mi despre spațiul tău.</p>
+<section class="grid quote">
+  <div>
+    <h1><span>Povestește-mi</span> despre spațiul tău</h1>
+    <p>Completează câteva rânduri sau scrie-mi direct la <a class="go" style="padding:0 0 1px" href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a></p>
+  </div>
+  <form id="quote-form">
+    <div class="two">
+      <div><label class="l" for="q-name">Nume</label><input type="text" id="q-name" name="name" autocomplete="name" required></div>
+      <div><label class="l" for="q-email">Email</label><input type="email" id="q-email" name="email" autocomplete="email" required></div>
     </div>
-    <div class="direct">
-      <p>Sau scrie-mi direct:</p>
-      <a href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a>
-      <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">@raelle.design pe Instagram</a>
-    </div>
-  </section>
-  <form class="form on-white" id="quote-form">
     <fieldset>
-      <legend>Ce pachet te interesează?</legend>
+      <legend>Pachet</legend>
       <div class="picks">
         <label><input type="radio" name="pachet" value="Nu știu încă" data-key="" checked>Nu știu încă</label>
         <label><input type="radio" name="pachet" value="Esențial" data-key="esential">Esențial</label>
@@ -49,48 +51,32 @@
         <label><input type="radio" name="pachet" value="Luxury" data-key="luxury">Luxury</label>
       </div>
     </fieldset>
-    <div class="two">
-      <div><label class="l" for="q-name">Nume</label><input type="text" id="q-name" name="name" autocomplete="name" required></div>
-      <div><label class="l" for="q-email">Email</label><input type="email" id="q-email" name="email" autocomplete="email" required></div>
-    </div>
     <div><label class="l" for="q-mp">Suprafața în mp (opțional)</label><input type="text" id="q-mp" name="mp" inputmode="numeric" maxlength="4"></div>
-    <div><label class="l" for="q-message">Despre proiect</label><textarea id="q-message" name="message" rows="4" required placeholder="Ce spațiu ai, ce îți dorești și orice altceva consideri important"></textarea></div>
-    <div class="form-end">
-      <button class="btn" type="submit">Trimite mesajul</button>
-      <p>Se deschide aplicația ta de email, cu mesajul completat. Acolo poți atașa planuri sau poze.</p>
-    </div>
-    <div class="sent" role="status" hidden>
-      <p>Nu s-a deschis emailul? Copiază mesajul și trimite-l la raelleinteriordesign@gmail.com.</p>
-      <button class="btn" type="button" id="copy">Copiază mesajul</button>
+    <div><label class="l" for="q-message">Despre proiect</label><textarea id="q-message" name="message" rows="4" required placeholder="Ce spațiu ai și ce îți dorești"></textarea></div>
+    <div class="send">
+      <button class="go" type="submit">Trimite mesajul</button>
+      <p class="quiet">Se deschide aplicația ta de email, cu mesajul completat. Acolo poți atașa planuri sau poze.</p>
+      <div class="sent" role="status" hidden>
+        <p class="quiet">Nu s-a deschis emailul? Copiază mesajul și trimite-l la raelleinteriordesign@gmail.com.</p>
+        <button class="go" style="font:400 17px Jost,sans-serif" type="button" id="copy">Copiază mesajul</button>
+      </div>
     </div>
   </form>
-</div>
+</section>
 </main>
 
-<footer class="foot on-ox" id="contact">
-  <div class="foot-top">
-    <div class="foot-talk">
-      <h2>Povestește-mi despre spațiul tău.</h2>
-      <a class="foot-mail" href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a>
-    </div>
-    <div class="foot-links">
-      <div>
-        <a href="index.html#proiecte">Proiecte</a>
-        <a href="index.html#preturi">Prețuri</a>
-        <a href="consultanta.html">Consultanță privată</a>
-        <a href="oferta.html">Cere o ofertă</a>
-      </div>
-      <div>
-        <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener">TikTok</a>
-        <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </div>
+<footer class="foot" data-tone="night" id="contact">
   <span class="wordmark" aria-hidden="true"></span>
-  <p class="foot-end"><span>Raëlle Design</span><span>București, România</span></p>
+  <a class="foot-mail" href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a>
+  <div class="foot-links">
+    <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p class="foot-end">Raëlle Design, București</p>
 </footer>
 
+<script src="vendor/lenis.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
