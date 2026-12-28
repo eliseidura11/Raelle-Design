@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planifică-ți interiorul, Raëlle Design</title>
+<meta name="description" content="Spune ce spațiu ai, câți metri pătrați și cât de mult ajutor vrei. Vezi pe loc o estimare și trimite planul către Raëlle Design.">
+<meta property="og:title" content="Planifică-ți interiorul, Raëlle Design">
+<meta property="og:description" content="Spune ce spațiu ai, câți metri pătrați și cât de mult ajutor vrei. Vezi pe loc o estimare și trimite planul către Raëlle Design.">
+<meta name="theme-color" content="#1B2721">
+<link rel="icon" href="img/studio/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/forum-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.add('motion')</script>
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar-logo" href="index.html"><span class="wordmark"></span><span class="sr">Raëlle Design, pagina principală</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
+  <nav class="bar-links" id="menu" aria-label="Navigare principală">
+    <div>
+      <a href="index.html#proiecte">Proiecte</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#pachete">Pachete</a>
+    </div>
+    <div>
+      <a href="consultanta.html">Consultanță</a>
+      <a class="btn" href="planifica.html">Planifică</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<form class="plan" id="plan">
+  <header>
+    <h1>Planifică-ți interiorul</h1>
+    <div class="sum" aria-live="polite">
+      <h2>Planul tău</h2>
+      <p id="sum-line">Un apartament</p>
+      <p class="price" id="sum-price">Alege pachetul și suprafața</p>
+      <p id="sum-note">și îți arăt pe loc o estimare.</p>
+    </div>
+  </header>
+  <div class="body">
+    <fieldset><legend>Ce amenajezi?</legend><div class="picks"><label><input type="radio" name="spatiu" value="Apartament" checked>Apartament</label><label><input type="radio" name="spatiu" value="Casă">Casă</label><label><input type="radio" name="spatiu" value="O cameră">O cameră</label><label><input type="radio" name="spatiu" value="Bucătărie sau baie">Bucătărie sau baie</label></div></fieldset>
+    <div class="q"><label for="q-mp">Câți metri pătrați?</label><input type="text" id="q-mp" name="mp" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="80"></div>
+    <fieldset><legend>Cât de mult te ajut?</legend><div class="picks"><label><input type="radio" name="pachet" value="Nu știu încă" checked>Nu știu încă</label><label><input type="radio" name="pachet" value="Esențial">Esențial<small>Preț personalizat</small></label><label><input type="radio" name="pachet" value="Premium">Premium<small>40 € / mp</small></label><label><input type="radio" name="pachet" value="Luxury">Luxury<small>57 € / mp</small></label></div><a class="go" href="index.html#pachete">Compară pachetele</a></fieldset>
+    <fieldset><legend>În ce etapă ești?</legend><div class="picks"><label><input type="radio" name="etapa" value="Caut idei" checked>Caut idei</label><label><input type="radio" name="etapa" value="Am deja spațiul">Am deja spațiul</label><label><input type="radio" name="etapa" value="Urmează renovarea">Urmează renovarea</label><label><input type="radio" name="etapa" value="Lucrările au început">Lucrările au început</label></div></fieldset>
+    <div class="q"><label for="q-message">Ce îți dorești?</label><textarea id="q-message" name="message" rows="3" placeholder="Câteva rânduri despre casă și despre cum trăiești în ea"></textarea></div>
+    <div class="q"><label for="q-name">Cum te cheamă?</label><input type="text" id="q-name" name="name" autocomplete="name" required></div>
+    <div class="q"><label for="q-email">Unde îți răspund?</label><input type="email" id="q-email" name="email" autocomplete="email" placeholder="nume@email.com" required></div>
+    <div class="send">
+      <button class="btn" type="submit">Trimite planul</button>
+      <p>Se deschide aplicația ta de email, cu planul completat. Acolo poți atașa poze sau planșe.</p>
+      <div class="sent" role="status" hidden>
+        <p>Nu s-a deschis emailul? Copiază planul și trimite-l la raelleinteriordesign@gmail.com.</p>
+        <button class="go" type="button" id="copy">Copiază planul</button>
+      </div>
+    </div>
+  </div>
+</form>
+</main>
+
+<footer class="foot" id="contact">
+  <picture><source media="(max-width:900px)" srcset="img/intrare/hol-s.webp"><img class="foot-hall" src="img/intrare/hol.webp" width="1920" height="1080" alt="" loading="lazy"></picture>
+  <span class="wordmark" aria-hidden="true"></span>
+  <a class="btn" href="consultanta.html">Rezervă o oră cu mine</a>
+  <p class="l"><a href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a></p>
+  <p class="r">
+    <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener">LinkedIn</a>
+  </p>
+</footer>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="script.js" onerror="document.documentElement.classList.remove('motion')"></script>
+</body>
+</html>
