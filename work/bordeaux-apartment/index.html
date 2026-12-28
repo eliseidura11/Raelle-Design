@@ -1,200 +1,153 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bordeaux Apartment — Raëlle Design</title>
-<meta name="description" content="A primary suite and open kitchen built around one wine-dark palette, told room by room.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,500;1,400;1,500&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bordeaux Apartment, Raëlle Design</title>
+<meta name="description" content="Un apartament din București cu o singură paletă, roșu de vin, purtată din bucătărie până în baie.">
+<meta property="og:title" content="Bordeaux Apartment, Raëlle Design">
+<meta property="og:description" content="Un apartament din București cu o singură paletă, roșu de vin, purtată din bucătărie până în baie.">
+<link rel="icon" href="../../img/studio/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
 </head>
-<body>
+<body class="t-bordeaux">
 
-<header class="bx-topbar">
-  <a href="../../index.html" class="bx-mark"><img src="../../images-brand/logo.png" alt="Raëlle Design"></a>
-  <a href="../../index.html#work" class="bx-back">&larr; All work</a>
+<header class="bar t-bordeaux">
+  <a class="bar-logo" href="../../index.html"><span class="wordmark"></span><span class="sr">Raëlle Design, pagina principală</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
+  <nav id="menu" aria-label="Navigare principală">
+    <a href="../../index.html#proiecte">Proiecte</a>
+    <a href="../../index.html#servicii">Servicii</a>
+    <a href="../../index.html#despre">Despre</a>
+    <a href="../../index.html#preturi">Prețuri</a>
+    <a href="../../consultanta.html">Consultanță</a>
+    <a class="btn" href="../../oferta.html">Cere o ofertă</a>
+  </nav>
 </header>
 
-<!-- ROOM INDEX -->
-<nav class="bx-index" aria-label="Rooms">
-  <a href="#living">I <span>Living</span></a>
-  <a href="#kitchen">II <span>Kitchen</span></a>
-  <a href="#threshold">III <span>Threshold</span></a>
-  <a href="#bath">IV <span>Bath</span></a>
-  <a href="#shower">V <span>Shower</span></a>
-  <a href="#evening">VI <span>Evening</span></a>
-</nav>
-
-<!-- HERO -->
-<section class="bx-hero">
-  <div class="bx-hero-frame">
-    <div class="bx-arch" data-bx-parallax data-speed="0.3">
-      <img src="images/hero.jpg" alt="Freestanding tub beneath sculptural bronze pendants, toile de Jouy wallpaper behind">
+<main>
+<section class="p-hero">
+  <div class="p-hero-text">
+    <div>
+      <h1>Bordeaux Apartment</h1>
+      <p class="lead">O singură paletă, de culoarea vinului, din bucătărie până în baie.</p>
+    </div>
+    <div>
+      <dl class="facts">
+        <div><dt>Material</dt><dd>Marmură cu vine roșii</dd></div>
+        <div><dt>Tip</dt><dd>Rezidențial</dd></div>
+        <div><dt>Loc</dt><dd>București</dd></div>
+        <div><dt>An</dt><dd>2026</dd></div>
+      </dl>
+      <div class="p-slab"><img src="../../img/bordeaux/slab.webp" alt="Detaliu de material: marmură cu vine roșii"></div>
     </div>
   </div>
-  <div class="bx-hero-text">
-    <p class="bx-eyebrow">Residential — Bucharest, 2026</p>
-    <h1>Bordeaux<br><em>Apartment</em></h1>
-    <p class="bx-hero-sub">One wine-dark palette, carried from the kitchen island to the bathwater.</p>
+  <div class="p-hero-pic"><img src="../../img/bordeaux/bath-800.webp" srcset="../../img/bordeaux/bath-800.webp 800w, ../../img/bordeaux/bath-1600.webp 1600w" sizes="(max-width:860px) 100vw, 46vw" width="1600" height="2000" alt="Cadă freestanding sub trei corpuri de iluminat din bronz, cu tapet toile de Jouy" fetchpriority="high" style="view-transition-name:room-bordeaux"></div>
+</section>
+
+<section class="section">
+  <p class="concept">Marmura cu vine roșii a fost aleasă înaintea mobilierului, a scaunelor și a luminii. Este singurul material care apare în fiecare cameră a apartamentului.</p>
+</section>
+
+<section class="room">
+  <img src="../../img/bordeaux/living-800.webp" srcset="../../img/bordeaux/living-800.webp 800w, ../../img/bordeaux/living-1600.webp 1588w" sizes="(max-width:860px) 100vw, 58vw" width="1588" height="2000" alt="Canapea din catifea verde-măsliniu, cu bucătăria deschisă și candelabrul roșu în fundal" loading="lazy">
+  <div>
+    <h2>Livingul păstrează o singură notă vie.</h2>
+    <p class="lead">O canapea din catifea măslinie, intenționat reținută, pentru ca de pe ea singura culoare saturată să rămână candelabrul din sticlă roșie de deasupra insulei.</p>
   </div>
 </section>
 
-<!-- I — LIVING -->
-<section class="bx-room" id="living">
-  <div class="bx-room-frame bx-room-frame--right">
-    <div class="bx-arch" data-bx-parallax data-speed="0.18">
-      <img src="images/living.jpg" alt="Olive velvet sectional facing an open kitchen with a red glass chandelier">
+<section class="room flip">
+  <img src="../../img/bordeaux/kitchen-detail-800.webp" srcset="../../img/bordeaux/kitchen-detail-800.webp 800w, ../../img/bordeaux/kitchen-detail-1600.webp 1588w" sizes="(max-width:860px) 100vw, 58vw" width="1588" height="2000" alt="Marmură cu vine roșii pe perete și pe insulă, cu un vas din ceramică" loading="lazy">
+  <div>
+    <h2>Întâi marmura, apoi restul.</h2>
+    <p class="lead">Stejarul, oțelul negru și catifeaua roșie au fost alese după piatră, ca să stea liniștite lângă ea.</p>
+  </div>
+</section>
+
+<figure class="wide">
+  <div class="drift"><img src="../../img/bordeaux/kitchen-wide-800.webp" srcset="../../img/bordeaux/kitchen-wide-800.webp 800w, ../../img/bordeaux/kitchen-wide-1600.webp 1600w" sizes="100vw" width="1600" height="2000" alt="Insulă din stejar cu scaune din catifea roșie, sub un candelabru din tuburi de sticlă roșie" loading="lazy" style="object-position:50% 78%"></div>
+  <figcaption class="lead">Blatul din stejar stă pe o bază texturată din cărămidă de sticlă: singura suprafață din cameră făcută pentru a fi atinsă.</figcaption>
+</figure>
+
+<section class="room small">
+  <img src="../../img/bordeaux/ritual-800.webp" srcset="../../img/bordeaux/ritual-800.webp 800w, ../../img/bordeaux/ritual-1600.webp 1086w" sizes="(max-width:860px) 100vw, 42vw" width="1086" height="1448" alt="O persoană toarnă vin roșu lângă insulă" loading="lazy">
+  <div>
+    <h2>Loc pentru o sticlă și două pahare</h2>
+    <p class="lead">Insula e gândită pentru cele zece minute dinaintea cinei, când se deschide o sticlă și toată lumea ajunge să stea sprijinită de blat.</p>
+  </div>
+</section>
+
+<section class="room flip">
+  <img src="../../img/bordeaux/threshold-800.webp" srcset="../../img/bordeaux/threshold-800.webp 800w, ../../img/bordeaux/threshold-1600.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" width="1600" height="2000" alt="Trecere cu plăci bordeaux lucioase și perete din sticlă texturată" loading="lazy">
+  <div>
+    <h2>Pragul unde se schimbă lumina</h2>
+    <p class="lead">Dincolo de bucătărie, paleta se întoarce spre interior. Plăcile bordeaux lucioase prind lumina și marchează locul unde apartamentul trece de la bucătărie la baie.</p>
+  </div>
+</section>
+
+<figure class="wide">
+  <div class="drift"><img src="../../img/bordeaux/mirror-800.webp" srcset="../../img/bordeaux/mirror-800.webp 800w, ../../img/bordeaux/mirror-1600.webp 1600w" sizes="100vw" width="1600" height="2000" alt="Oglindă în arc cu ramă de alamă, deasupra a două lavoare pe piedestal din marmură" loading="lazy" style="object-position:50% 70%"></div>
+  <figcaption class="lead">Două lavoare, tăiate din aceeași marmură ca în bucătărie. Tapetul toile, ales pentru scenele de grădină, înfășoară cada și lavoarele într-un singur perete continuu.</figcaption>
+</figure>
+
+<div class="pair">
+  <figure><img src="../../img/bordeaux/sinks-detail-800.webp" srcset="../../img/bordeaux/sinks-detail-800.webp 800w, ../../img/bordeaux/sinks-detail-1600.webp 1600w" sizes="(max-width:860px) 50vw, 55vw" width="1600" height="2000" alt="Lavoar rotund pe piedestal din marmură, cu baterie din alamă" loading="lazy"><figcaption>Lavoar pe piedestal din marmură</figcaption></figure>
+  <figure><img src="../../img/bordeaux/shower-800.webp" srcset="../../img/bordeaux/shower-800.webp 800w, ../../img/bordeaux/shower-1600.webp 1600w" sizes="(max-width:860px) 50vw, 40vw" width="1600" height="2000" alt="Duș walk-in placat cu zellige bordeaux, cu nișă pentru prosoape" loading="lazy"><figcaption>Dușul nu are ușă, doar o treaptă și o schimbare de placaj</figcaption></figure>
+</div>
+
+<section class="room small flip">
+  <img src="../../img/bordeaux/tub-evening-800.webp" srcset="../../img/bordeaux/tub-evening-800.webp 800w, ../../img/bordeaux/tub-evening-1600.webp 1600w" sizes="(max-width:860px) 100vw, 42vw" width="1600" height="2000" alt="Cada seara, luminată doar de corpurile de iluminat" loading="lazy">
+  <div>
+    <h2>Seara, tapetul devine textură.</h2>
+    <p class="lead">Noaptea, camera rămâne doar cu cele trei corpuri din bronz. Nu mai citești scena de grădină de pe perete, vezi numai culoarea de dedesubt.</p>
+  </div>
+</section>
+
+<div class="pair">
+  <figure><img src="../../img/bordeaux/hallway-800.webp" srcset="../../img/bordeaux/hallway-800.webp 800w, ../../img/bordeaux/hallway-1600.webp 1600w" sizes="(max-width:860px) 50vw, 55vw" width="1600" height="2000" alt="Baia văzută dinspre cadă, cu pardoseală albă cu cabochon" loading="lazy"><figcaption>Baia, dinspre cadă</figcaption></figure>
+  <figure><img src="../../img/bordeaux/wc-nook-800.webp" srcset="../../img/bordeaux/wc-nook-800.webp 800w, ../../img/bordeaux/wc-nook-1600.webp 1600w" sizes="(max-width:860px) 50vw, 40vw" width="1600" height="2000" alt="Toaletă separată, cu plăci bordeaux și poliță din marmură" loading="lazy"><figcaption>Toaleta separată, cu nișă din marmură</figcaption></figure>
+</div>
+
+<section class="p-cta">
+  <h2>Ți-a plăcut acest proiect? Hai să vorbim despre al tău.</h2>
+  <a class="btn" href="../../oferta.html">Cere o ofertă</a>
+</section>
+
+<a class="next t-oak" href="../../work/oak-house/index.html">
+  <span class="next-text"><span class="lead">Următorul proiect</span><strong>Oak House</strong></span>
+  <span class="slab-view">
+    <img src="../../img/oak/living-room-800.webp" srcset="../../img/oak/living-room-800.webp 800w, ../../img/oak/living-room-1600.webp 1600w" sizes="(max-width:860px) 100vw, 46vw" width="1600" height="2000" alt="Canapea verde-salvie, tavan cu grinzi din lemn și scară în spatele unui paravan din corzi" loading="lazy" style="view-transition-name:room-oak">
+    <span class="slab-stone"><img src="../../img/oak/slab.webp" alt="" loading="lazy"></span>
+  </span>
+</a>
+</main>
+
+<footer class="foot on-ox" id="contact">
+  <div class="foot-top">
+    <div class="foot-talk">
+      <h2>Povestește-mi despre spațiul tău.</h2>
+      <a class="foot-mail" href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a>
     </div>
-    <p class="bx-caption">Olive bouclé, one red chandelier</p>
-  </div>
-  <div class="bx-room-text" data-bx-reveal>
-    <span class="bx-numeral">I</span>
-    <p class="bx-eyebrow">Living</p>
-    <h2>The room keeps<br>one bright note.</h2>
-    <p>
-      An olive velvet sectional anchors the seating end of the apartment — deliberately muted, so the
-      red glass chandelier over the kitchen island stays the only saturated color you see from the sofa.
-    </p>
-  </div>
-</section>
-
-<!-- II — KITCHEN -->
-<section class="bx-room" id="kitchen">
-  <div class="bx-room-text" data-bx-reveal>
-    <span class="bx-numeral">II</span>
-    <p class="bx-eyebrow">Kitchen</p>
-    <h2>Marble first,<br>everything after.</h2>
-    <p>
-      The rosso-veined slab on the backsplash was chosen before the cabinetry, the chairs, or the light
-      fixture. Oak, black steel, and red velvet were each picked afterward, to sit quietly next to the stone.
-    </p>
-  </div>
-  <div class="bx-room-frame">
-    <div class="bx-arch" data-bx-parallax data-speed="0.18">
-      <img src="images/kitchen-detail.jpg" alt="Close-up of rosso-veined marble island top with a ceramic vase">
-    </div>
-    <p class="bx-caption">Backsplash and island, one slab</p>
-  </div>
-</section>
-
-<!-- FULL BLEED: KITCHEN WIDE -->
-<section class="bx-panel">
-  <div class="bx-panel-media" data-bx-parallax data-speed="0.15">
-    <img src="images/kitchen-wide.jpg" alt="Kitchen island with red velvet stools under a red glass tube chandelier">
-  </div>
-  <p class="bx-panel-line">A textured glass-block base holds the oak counter — the one surface in the room built to be touched.</p>
-</section>
-
-<!-- RITUAL -->
-<section class="bx-room" id="ritual">
-  <div class="bx-room-frame bx-room-frame--right">
-    <div class="bx-arch" data-bx-parallax data-speed="0.18">
-      <img src="images/ritual.jpg" alt="A woman pouring red wine at the kitchen island">
-    </div>
-    <p class="bx-caption">Before dinner, not during it</p>
-  </div>
-  <div class="bx-room-text" data-bx-reveal>
-    <p class="bx-eyebrow">Ritual</p>
-    <h2>Sized for a bottle<br>and two glasses.</h2>
-    <p>
-      The island isn't built for a full dinner service — it's built for the ten minutes before one,
-      when a bottle gets opened and everyone ends up leaning on the counter instead of sitting down.
-    </p>
-  </div>
-</section>
-
-<!-- III — THRESHOLD -->
-<section class="bx-room" id="threshold">
-  <div class="bx-room-text" data-bx-reveal>
-    <span class="bx-numeral">III</span>
-    <p class="bx-eyebrow">Threshold</p>
-    <h2>Where the light<br>changes rooms.</h2>
-    <p>
-      Past the kitchen, the palette turns inward. A polished bordeaux tile catches light on purpose,
-      marking the corridor where the apartment stops being a kitchen and starts being a bath.
-    </p>
-  </div>
-  <div class="bx-room-frame">
-    <div class="bx-arch" data-bx-parallax data-speed="0.18">
-      <img src="images/threshold.jpg" alt="Hallway with reflective bordeaux tile leading toward the toile-papered WC">
-    </div>
-    <p class="bx-caption">The corridor into the bath</p>
-  </div>
-</section>
-
-<!-- IV — BATH -->
-<section class="bx-room" id="bath">
-  <div class="bx-room-frame bx-room-frame--right">
-    <div class="bx-arch" data-bx-parallax data-speed="0.18">
-      <img src="images/sinks-detail.jpg" alt="Close-up of a marble pedestal sink with a brass tap">
-    </div>
-    <p class="bx-caption">Same slab as the kitchen island</p>
-  </div>
-  <div class="bx-room-text" data-bx-reveal>
-    <span class="bx-numeral">IV</span>
-    <p class="bx-eyebrow">Primary Bath</p>
-    <h2>Two sinks,<br>one continuous<br>wall of toile.</h2>
-    <p>
-      The pedestals are cut from the same marble as the kitchen — the one material that appears in every
-      room of the apartment. An eighteenth-century-style toile print, chosen for its garden scenes rather
-      than its history, wraps the tub and the sinks in a single unbroken wall.
-    </p>
-  </div>
-</section>
-
-<!-- V — SHOWER -->
-<section class="bx-panel bx-panel--tall" id="shower">
-  <div class="bx-panel-media" data-bx-parallax data-speed="0.15">
-    <img src="images/shower.jpg" alt="Walk-in shower lined in glossy bordeaux zellige tile with a built-in towel niche">
-  </div>
-  <p class="bx-panel-line">No glass door — just a change in tile height and a step down, so the wet room reads as part of the same space.</p>
-</section>
-
-<!-- VI — EVENING -->
-<section class="bx-room" id="evening">
-  <div class="bx-room-text" data-bx-reveal>
-    <span class="bx-numeral">VI</span>
-    <p class="bx-eyebrow">Evening</p>
-    <h2>The toile stops<br>being a picture.</h2>
-    <p>
-      At night, the room runs on the three bronze pendants alone. The wallpaper goes from pattern to
-      pure texture — you stop reading the garden scene printed on it and start seeing only the color underneath.
-    </p>
-  </div>
-  <div class="bx-room-frame">
-    <div class="bx-arch" data-bx-parallax data-speed="0.18">
-      <img src="images/tub-evening.jpg" alt="The freestanding tub at night, lit only by the pendant lights and window">
-    </div>
-    <p class="bx-caption">The tub, after dark</p>
-  </div>
-</section>
-
-<!-- DETAILS -->
-<section class="bx-details">
-  <p class="bx-eyebrow bx-details-eyebrow">Details</p>
-  <div class="bx-details-grid">
-    <div class="bx-arch bx-arch--grid" data-bx-reveal>
-      <img src="images/mirror.jpg" alt="Arched brass-framed mirror over twin marble pedestal sinks">
-    </div>
-    <div class="bx-arch bx-arch--grid" data-bx-reveal>
-      <img src="images/wc-nook.jpg" alt="Separate WC nook with bordeaux tile and a marble niche shelf">
+    <div class="foot-links">
+      <div>
+        <a href="../../index.html#proiecte">Proiecte</a>
+        <a href="../../index.html#preturi">Prețuri</a>
+        <a href="../../consultanta.html">Consultanță privată</a>
+        <a href="../../oferta.html">Cere o ofertă</a>
+      </div>
+      <div>
+        <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
   </div>
-</section>
-
-<section class="bx-project-cta">
-  <p>Ți-a plăcut acest proiect? Rezervă o consultanță gratuită și hai să dăm viață ideilor tale împreună!</p>
-  <a href="../../oferta.html">Contactează-mă</a>
-</section>
-
-<footer class="bx-footer">
-  <img class="bx-footer-logo" src="../../images-brand/logo.png" alt="Raëlle Design">
-  <p class="bx-footer-line">Bordeaux Apartment</p>
-  <a class="bx-footer-link" href="../../index.html#work">See more work &rarr;</a>
+  <span class="wordmark" aria-hidden="true"></span>
+  <p class="foot-end"><span>Raëlle Design</span><span>București, România</span></p>
 </footer>
 
-<script src="script.js"></script>
+<script src="../../script.js"></script>
 </body>
 </html>

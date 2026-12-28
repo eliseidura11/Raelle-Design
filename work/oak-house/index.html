@@ -1,199 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oak House — Raëlle Design</title>
-<meta name="description" content="A full ground floor built on light oak, walnut, and linen — with one deep green room as the surprise.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,500;1,400;1,500&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oak House, Raëlle Design</title>
+<meta name="description" content="Parterul unei case din București, construit pe stejar deschis, nuc și in, cu o singură cameră verde ca surpriză.">
+<meta property="og:title" content="Oak House, Raëlle Design">
+<meta property="og:description" content="Parterul unei case din București, construit pe stejar deschis, nuc și in, cu o singură cameră verde ca surpriză.">
+<link rel="icon" href="../../img/studio/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
 </head>
-<body>
+<body class="t-oak">
 
-<header class="oh-topbar">
-  <a href="../../index.html" class="oh-mark"><img src="../../images-brand/logo.png" alt="Raëlle Design"></a>
-  <a href="../../index.html#work" class="oh-back">&larr; All work</a>
+<header class="bar t-oak">
+  <a class="bar-logo" href="../../index.html"><span class="wordmark"></span><span class="sr">Raëlle Design, pagina principală</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Meniu</button>
+  <nav id="menu" aria-label="Navigare principală">
+    <a href="../../index.html#proiecte">Proiecte</a>
+    <a href="../../index.html#servicii">Servicii</a>
+    <a href="../../index.html#despre">Despre</a>
+    <a href="../../index.html#preturi">Prețuri</a>
+    <a href="../../consultanta.html">Consultanță</a>
+    <a class="btn" href="../../oferta.html">Cere o ofertă</a>
+  </nav>
 </header>
 
-<!-- HERO -->
-<section class="oh-hero">
-  <div class="oh-hero-media" data-oh-parallax data-speed="0.3">
-    <img src="images/living-room.jpg" alt="Sage sectional sofa in front of a rope room divider, staircase behind">
-  </div>
-  <div class="oh-hero-veil"></div>
-  <div class="oh-hero-content">
-    <p class="oh-eyebrow">Residential — Bucharest, 2026</p>
-    <h1>Oak <em>House</em></h1>
-  </div>
-</section>
-
-<div class="oh-rule"></div>
-
-<!-- STATEMENT -->
-<section class="oh-statement">
-  <p class="oh-eyebrow">Concept</p>
-  <p class="oh-statement-text">
-    Most of this house runs on three materials — light oak floors, walnut cabinetry, and linen-textured wall
-    panels — kept quiet on purpose. Then, behind one door, the palette breaks: a powder room in deep bottle
-    green, the one room in the house that isn't trying to stay out of the way.
-  </p>
-</section>
-
-<div class="oh-rule"></div>
-
-<!-- ROOM: ENTRY -->
-<section class="oh-room">
-  <div class="oh-room-media" data-oh-parallax data-speed="0.16">
-    <img src="images/entry-console.jpg" alt="Walnut console table under an oval mirror, arched glass door to the dining room beyond">
-  </div>
-  <div class="oh-room-text" data-oh-reveal>
-    <span class="oh-numeral">01</span>
-    <p class="oh-eyebrow">Entry</p>
-    <h2>The first room<br>is a hallway.</h2>
-    <p>
-      A narrow console and an oval mirror are the only furniture in the entry — everything else is the
-      arched glass door, framing the dining room before you've stepped into it.
-    </p>
-  </div>
-</section>
-
-<!-- BLEED -->
-<section class="oh-bleed">
-  <div class="oh-bleed-media" data-oh-parallax data-speed="0.15">
-    <img src="images/dining-wide.jpg" alt="Walnut dining table with wishbone chairs, an olive tree by the window">
-  </div>
-  <p class="oh-bleed-line">Seven chairs around a table built for one — the olive tree in the corner does the rest of the decorating.</p>
-</section>
-
-<!-- ROOM: READING NOOK -->
-<section class="oh-room oh-room--reverse">
-  <div class="oh-room-media" data-oh-parallax data-speed="0.16">
-    <img src="images/reading-nook.jpg" alt="Walnut bookshelf with a linen armchair and ottoman, telescope on the shelf">
-  </div>
-  <div class="oh-room-text" data-oh-reveal>
-    <span class="oh-numeral">02</span>
-    <p class="oh-eyebrow">Reading Corner</p>
-    <h2>A shelf<br>full of things,<br>not styling.</h2>
-    <p>
-      The bookshelf holds an actual telescope next to actual books — the kind of corner that gets used,
-      not photographed and then avoided.
-    </p>
-  </div>
-</section>
-
-<!-- MATERIALS: KITCHEN -->
-<section class="oh-materials">
-  <div class="oh-materials-media" data-oh-parallax data-speed="0.14">
-    <img src="images/kitchen.jpg" alt="Light oak kitchen cabinetry with dome pendant lights over the island">
-  </div>
-  <div class="oh-materials-text" data-oh-reveal>
-    <span class="oh-numeral">03</span>
-    <p class="oh-eyebrow">Kitchen</p>
-    <h2>Oak that stays<br>light, on purpose.</h2>
-    <p>
-      Cerused, pale-grain oak instead of the darker stain used everywhere else — the kitchen is the one
-      room that runs on daylight, so the wood was chosen to keep catching it.
-    </p>
-    <ul class="oh-swatches">
-      <li style="--sw:#C8A876"><span>Light oak</span></li>
-      <li style="--sw:#4A3626"><span>Walnut</span></li>
-      <li style="--sw:#E7E1D3"><span>Linen</span></li>
-      <li style="--sw:#39492E"><span>Bottle green</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- BLEED -->
-<section class="oh-bleed oh-bleed--tall">
-  <div class="oh-bleed-media" data-oh-parallax data-speed="0.15">
-    <img src="images/coffee-corner.jpg" alt="Built-in coffee station with open walnut shelving and an espresso machine">
-  </div>
-  <p class="oh-bleed-line">A proper coffee corner — open shelving instead of a cabinet, so the good cups stay visible.</p>
-</section>
-
-<!-- ROOM: DINING DETAIL -->
-<section class="oh-room">
-  <div class="oh-room-media" data-oh-parallax data-speed="0.16">
-    <img src="images/dining-detail.jpg" alt="Close-up of the dining table with a stoneware vase and dried branches">
-  </div>
-  <div class="oh-room-text" data-oh-reveal>
-    <span class="oh-numeral">04</span>
-    <p class="oh-eyebrow">Dining</p>
-    <h2>One table,<br>set for a Tuesday.</h2>
-    <p>
-      No runner, no place settings — just a single stoneware vase, because the table is meant to look
-      ready on an ordinary night, not staged for one.
-    </p>
-  </div>
-</section>
-
-<!-- ATMOSPHERE -->
-<section class="oh-atmosphere">
-  <div class="oh-atmosphere-frame">
-    <div class="oh-atmosphere-media" data-oh-parallax data-speed="0.1">
-      <img src="images/media-wall.jpg" alt="The living room media wall in the evening, warm lamp light">
+<main>
+<section class="p-hero">
+  <div class="p-hero-text">
+    <div>
+      <h1>Oak House</h1>
+      <p class="lead">Stejar deschis, nuc și in. Și o singură cameră care nu se supune.</p>
+    </div>
+    <div>
+      <dl class="facts">
+        <div><dt>Material</dt><dd>Stejar deschis</dd></div>
+        <div><dt>Tip</dt><dd>Rezidențial</dd></div>
+        <div><dt>Loc</dt><dd>București</dd></div>
+        <div><dt>An</dt><dd>2026</dd></div>
+      </dl>
+      <div class="p-slab"><img src="../../img/oak/slab.webp" alt="Detaliu de material: stejar deschis"></div>
     </div>
   </div>
-  <div class="oh-atmosphere-text" data-oh-reveal>
-    <p class="oh-eyebrow">Evening</p>
-    <p class="oh-statement-text oh-statement-text--light">
-      By evening the linen wall behind the fireplace catches the up-light and the room stops being a
-      living room and starts being the only lit room in the house.
-    </p>
+  <div class="p-hero-pic"><img src="../../img/oak/living-room-800.webp" srcset="../../img/oak/living-room-800.webp 800w, ../../img/oak/living-room-1600.webp 1600w" sizes="(max-width:860px) 100vw, 46vw" width="1600" height="2000" alt="Canapea verde-salvie, tavan cu grinzi din lemn și scară în spatele unui paravan din corzi" fetchpriority="high" style="view-transition-name:room-oak"></div>
+</section>
+
+<section class="section">
+  <p class="concept">Aproape toată casa stă pe trei materiale, ținute discret: pardoseli din stejar deschis, mobilier din nuc și panouri cu textură de in. Apoi, în spatele unei uși, paleta se rupe: o baie de serviciu verde-sticlă.</p>
+</section>
+
+<section class="room">
+  <img src="../../img/oak/entry-console-800.webp" srcset="../../img/oak/entry-console-800.webp 800w, ../../img/oak/entry-console-1600.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" width="1600" height="2000" alt="Consolă din nuc sub o oglindă ovală, lângă o ușă de sticlă în arc" loading="lazy">
+  <div>
+    <h2>Prima cameră este un hol.</h2>
+    <p class="lead">O consolă îngustă și o oglindă sunt singurele piese de mobilier de la intrare. Restul e ușa de sticlă în arc, care încadrează zona de luat masa înainte să ajungi în ea.</p>
   </div>
 </section>
 
-<div class="oh-rule oh-rule--light"></div>
+<figure class="wide">
+  <div class="drift"><img src="../../img/oak/dining-wide-800.webp" srcset="../../img/oak/dining-wide-800.webp 800w, ../../img/oak/dining-wide-1600.webp 1600w" sizes="100vw" width="1600" height="2000" alt="Masă din nuc cu scaune împletite, covor deschis și ferestre mari" loading="lazy" style="object-position:50% 72%"></div>
+  <figcaption class="lead">Masa din nuc, scaunele împletite și o oglindă cât peretele, care dublează lumina.</figcaption>
+</figure>
 
-<!-- BLEED: THE GREEN ROOM -->
-<section class="oh-bleed oh-bleed--tall oh-bleed--green">
-  <div class="oh-bleed-media" data-oh-parallax data-speed="0.15">
-    <img src="images/wc-vanity.jpg" alt="Deep green powder room with an oval mirror, brass sconces, and a walnut vanity">
-  </div>
-  <p class="oh-bleed-line">05 — Every other room agrees with the next one. This one doesn't try to.</p>
-</section>
-
-<!-- MATERIALS: THE GREEN ROOM -->
-<section class="oh-materials oh-materials--reverse">
-  <div class="oh-materials-media" data-oh-parallax data-speed="0.14">
-    <img src="images/wc-toilet.jpg" alt="Painted ceiling medallion above the powder room, green zellige tile">
-  </div>
-  <div class="oh-materials-text" data-oh-reveal>
-    <p class="oh-eyebrow">Powder Room</p>
-    <h2>A painted ceiling,<br>kept for last.</h2>
-    <p>
-      A hand-painted plaster medallion survived the renovation by accident — it's the reason the whole
-      room went dark green instead of matching the rest of the house.
-    </p>
+<section class="room flip">
+  <img src="../../img/oak/reading-nook-800.webp" srcset="../../img/oak/reading-nook-800.webp 800w, ../../img/oak/reading-nook-1600.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" width="1600" height="2000" alt="Șemineu liniar pe o bancă din nuc, masă rotundă cu o tablă de șah" loading="lazy">
+  <div>
+    <h2>Un colț făcut pentru a fi folosit</h2>
+    <p class="lead">Focul stă jos, pe toată lungimea băncii din nuc. Pe masa rotundă, o tablă de șah gata de joc.</p>
   </div>
 </section>
 
-<!-- GALLERY -->
-<section class="oh-gallery">
-  <p class="oh-eyebrow oh-gallery-eyebrow">Details</p>
-  <div class="oh-gallery-grid">
-    <figure class="oh-gallery-item" data-oh-reveal>
-      <img src="images/front-door.jpg" alt="Steel front door reflected in the entry mirror wall">
-    </figure>
-    <figure class="oh-gallery-item" data-oh-reveal>
-      <img src="images/glass-arch.jpg" alt="Arched fluted-glass display cabinet in the entry hall">
-    </figure>
+<section class="room">
+  <img src="../../img/oak/kitchen-800.webp" srcset="../../img/oak/kitchen-800.webp 800w, ../../img/oak/kitchen-1600.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" width="1600" height="2000" alt="Bucătărie din stejar deschis, cu insulă albă și trei corpuri de iluminat tip clopot" loading="lazy">
+  <div>
+    <h2>Stejar care rămâne deschis</h2>
+    <p class="lead">Un stejar cu fibră palidă, în locul nuanței închise din restul casei. Bucătăria trăiește din lumina zilei, iar lemnul a fost ales ca să o prindă.</p>
   </div>
 </section>
 
-<section class="oh-project-cta">
-  <p>Ți-a plăcut acest proiect? Rezervă o consultanță gratuită și hai să dăm viață ideilor tale împreună!</p>
-  <a href="../../oferta.html">Contactează-mă</a>
+<ul class="tones">
+  <li style="--c:#C8A876;--on:#2F1C12">Stejar deschis</li>
+  <li style="--c:#4A3626;--on:#F1E9DC">Nuc</li>
+  <li style="--c:#E7E1D3;--on:#2F1C12">In</li>
+  <li style="--c:#39492E;--on:#EEF2E4">Verde-sticlă</li>
+</ul>
+
+<div class="pair">
+  <figure><img src="../../img/oak/coffee-corner-800.webp" srcset="../../img/oak/coffee-corner-800.webp 800w, ../../img/oak/coffee-corner-1600.webp 1600w" sizes="(max-width:860px) 50vw, 55vw" width="1600" height="2000" alt="Colț de cafea cu polițe deschise din nuc și espressor" loading="lazy"><figcaption>Colțul de cafea, cu polițe deschise, ca să se vadă ceștile bune</figcaption></figure>
+  <figure><img src="../../img/oak/dining-detail-800.webp" srcset="../../img/oak/dining-detail-800.webp 800w, ../../img/oak/dining-detail-1600.webp 1600w" sizes="(max-width:860px) 50vw, 40vw" width="1600" height="2000" alt="Detaliu de masă din nuc cu un vas din ceramică și ramuri" loading="lazy"><figcaption>O masă pregătită pentru o marți obișnuită</figcaption></figure>
+</div>
+
+<figure class="wide">
+  <div class="drift"><img src="../../img/oak/media-wall-800.webp" srcset="../../img/oak/media-wall-800.webp 800w, ../../img/oak/media-wall-1600.webp 1600w" sizes="100vw" width="1600" height="2001" alt="Peretele cu șemineu din living, seara, în lumină caldă" loading="lazy" style="object-position:50% 62%"></div>
+  <figcaption class="lead">Seara, peretele cu textură de in prinde lumina din spatele panoului, iar livingul rămâne singura cameră aprinsă din casă.</figcaption>
+</figure>
+
+<section class="room flip">
+  <img src="../../img/oak/wc-vanity-800.webp" srcset="../../img/oak/wc-vanity-800.webp 800w, ../../img/oak/wc-vanity-1600.webp 1600w" sizes="(max-width:860px) 100vw, 58vw" width="1600" height="2000" alt="Baie de serviciu verde închis, cu oglindă ovală, aplice și mobilier din nuc" loading="lazy">
+  <div>
+    <h2>Toate camerele se înțeleg între ele. Asta nu încearcă.</h2>
+    <p class="lead">Verde-sticlă pe pereți, nuc sub lavoar și un tavan pe care nu te aștepți să îl găsești aici.</p>
+  </div>
 </section>
 
-<footer class="oh-footer">
-  <img class="oh-footer-logo" src="../../images-brand/logo.png" alt="Raëlle Design">
-  <p class="oh-footer-line">Oak House</p>
-  <a class="oh-footer-link" href="../../index.html#work">See more work &rarr;</a>
+<section class="room small">
+  <img src="../../img/oak/wc-toilet-800.webp" srcset="../../img/oak/wc-toilet-800.webp 800w, ../../img/oak/wc-toilet-1600.webp 1600w" sizes="(max-width:860px) 100vw, 42vw" width="1600" height="2000" alt="Medalion pictat pe tavan, deasupra plăcilor zellige verzi" loading="lazy">
+  <div>
+    <h2>Un tavan pictat, păstrat pentru final</h2>
+    <p class="lead">Medalionul din ipsos, pictat manual, a supraviețuit renovării din întâmplare. Din cauza lui toată camera a devenit verde închis.</p>
+  </div>
+</section>
+
+<div class="pair">
+  <figure><img src="../../img/oak/front-door-800.webp" srcset="../../img/oak/front-door-800.webp 800w, ../../img/oak/front-door-1600.webp 1600w" sizes="(max-width:860px) 50vw, 55vw" width="1600" height="2000" alt="Ușă de intrare din metal negru, reflectată în peretele de oglindă" loading="lazy"><figcaption>Ușa de intrare, reflectată în peretele de oglindă</figcaption></figure>
+  <figure><img src="../../img/oak/glass-arch-800.webp" srcset="../../img/oak/glass-arch-800.webp 800w, ../../img/oak/glass-arch-1600.webp 1600w" sizes="(max-width:860px) 50vw, 40vw" width="1600" height="2000" alt="Vitrină în arc din sticlă riflată, în hol" loading="lazy"><figcaption>Vitrina în arc din hol</figcaption></figure>
+</div>
+
+<section class="p-cta">
+  <h2>Ți-a plăcut acest proiect? Hai să vorbim despre al tău.</h2>
+  <a class="btn" href="../../oferta.html">Cere o ofertă</a>
+</section>
+
+<a class="next t-verdant" href="../../work/verdant-kitchen.html">
+  <span class="next-text"><span class="lead">Următorul proiect</span><strong>Verdant Kitchen</strong></span>
+  <span class="slab-view">
+    <img src="../../img/verdant/island-800.webp" srcset="../../img/verdant/island-800.webp 800w, ../../img/verdant/island-1600.webp 1600w" sizes="(max-width:860px) 100vw, 46vw" width="1600" height="2000" alt="Insulă din marmură verde cu colțuri rotunjite, sub un candelabru din tuburi de sticlă" loading="lazy" style="view-transition-name:room-verdant">
+    <span class="slab-stone"><img src="../../img/verdant/slab.webp" alt="" loading="lazy"></span>
+  </span>
+</a>
+</main>
+
+<footer class="foot on-ox" id="contact">
+  <div class="foot-top">
+    <div class="foot-talk">
+      <h2>Povestește-mi despre spațiul tău.</h2>
+      <a class="foot-mail" href="mailto:raelleinteriordesign@gmail.com">raelleinteriordesign@gmail.com</a>
+    </div>
+    <div class="foot-links">
+      <div>
+        <a href="../../index.html#proiecte">Proiecte</a>
+        <a href="../../index.html#preturi">Prețuri</a>
+        <a href="../../consultanta.html">Consultanță privată</a>
+        <a href="../../oferta.html">Cere o ofertă</a>
+      </div>
+      <div>
+        <a href="https://instagram.com/raelle.design" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@rahe.ciurchea" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.linkedin.com/in/rahela-c-6aa800256" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <span class="wordmark" aria-hidden="true"></span>
+  <p class="foot-end"><span>Raëlle Design</span><span>București, România</span></p>
 </footer>
 
-<script src="script.js"></script>
+<script src="../../script.js"></script>
 </body>
 </html>
